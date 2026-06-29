@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0f172a"/>
+  <rect x="70" y="70" width="1060" height="490" rx="34" fill="#111827" stroke="#60a5fa" stroke-width="4"/>
+  <text x="120" y="205" fill="#dbeafe" font-family="Arial, sans-serif" font-size="64" font-weight="700">api-region-residency-doctor</text>
+  <text x="120" y="292" fill="#bfdbfe" font-family="Arial, sans-serif" font-size="34">Make region residency docs enterprise-ready.</text>
+  <text x="120" y="382" fill="#f8fafc" font-family="ui-monospace, Menlo, monospace" font-size="30">regions • residency • DR • SCCs • migration</text>
+  <text x="120" y="462" fill="#93c5fd" font-family="ui-monospace, Menlo, monospace" font-size="30">npx api-region-residency-doctor docs/regions.md</text>
+</svg>
